@@ -1,5 +1,8 @@
-# Comprehensive-Analysis-of-Zomato-s-Restaurant-and-Customer-Data-to-Drive-Business-Growth
+# Zomato · Restaurants, ratings and delivery times
 
+The SQL examples examine orders, cuisines, reviews and referrals. Compare delivery times among restaurants with similar order volumes, and report rating counts alongside average scores.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
 
 ![DALL·E 2025-02-05 04 35 36 - A vibrant and professional cover image in a 16_9 aspect ratio representing Zomato and its association with food, restaurants, and dining experiences  ](https://github.com/user-attachments/assets/583bef2f-b0df-4b51-acdc-585e49100089)
 
@@ -12,7 +15,7 @@ The ultimate goal is to provide stakeholders with data-driven recommendations to
 
 ![SCHEMA](https://github.com/user-attachments/assets/c9ab1a94-37ac-48dc-a6d6-a311f64382b5)
 
-#  Objectives of the Project
+##  Objectives of the Project
 
 - Understand Customer Behavior : Analyze ordering patterns, preferences, and engagement metrics to identify loyal customers and high-value users.
 - Evaluate Restaurant Performance : Assess revenue generation, average order values, delivery times, and customer ratings to rank and categorize restaurants.
@@ -22,7 +25,7 @@ The ultimate goal is to provide stakeholders with data-driven recommendations to
 - Provide Actionable Recommendations : Translate insights into clear, actionable steps for stakeholders to improve customer retention, increase revenue, and enhance overall service 
   quality.
 
-# Business Questions Addressed
+## Business Questions Addressed
 
 
 The project addresses the following key business questions:
@@ -155,7 +158,7 @@ How We Solved the Business Questions
       GROUP BY RestaurantID
       ORDER BY AvgDeliveryTime ASC;
     
-# Extracted Insights
+## Extracted Insights
 
 - **Customer Behavior :**
   
@@ -182,7 +185,7 @@ How We Solved the Business Questions
   - Chinese cuisine generated the highest revenue, followed by Italian and Indian cuisines.
   - Premium customers were concentrated in specific cities, offering opportunities for targeted marketing campaigns.
 
-# Recommendations to Stakeholders
+## Recommendations to Stakeholders
 
 - **Customer Retention :**
   
